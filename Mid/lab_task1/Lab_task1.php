@@ -11,7 +11,7 @@
 
  form {
       background-color: #f9f9f9;
-      border-radius: 8px;
+      border-radius: 0px;
       padding: 20px;
       margin-top: 20px;
       box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.1);
@@ -22,7 +22,6 @@
 
 table{
       margin-top: 5px;
-      border: 2px solid white;
       padding: 10px;
       margin-left: auto;
       margin-right: auto;
